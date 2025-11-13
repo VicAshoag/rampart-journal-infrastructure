@@ -1,0 +1,23 @@
+[project]
+name = "rampart-journal-infrastructure"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/rampart-journal-infrastructure/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.rampart-journal-infrastructure]
+path = "contracts/rampart-journal-infrastructure.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
